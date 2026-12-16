@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:19:27.180Z",
+  "generatedAt": "2026-12-16T17:14:07.853Z",
   "packages": [
     {
       "manifest": {
@@ -5164,7 +5164,7 @@
       "category": "misc",
       "artifact": {
         "url": "https://raw.githubusercontent.com/palinalif/Marinara-Extensions/main/dist/webtools-0.1.0.zip",
-        "sha256": "8ed272698db7e667f8b525ba1e5303c90c51d050f28a9261db93113bdb8e3ee0",
+        "sha256": "be68bce78f0a9ba56432f5c68c15c32633a7ab21e5a9e5e4f986f83ab935a785",
         "bytes": 6983
       },
       "documentationUrl": "https://github.com/palinalif/Marinara-Extensions/tree/main/packages/webtools"
